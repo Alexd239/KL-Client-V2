@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1, "id": "klclient", "version": "0.7.0", "name": "KL Client",
+  "environment": "client",
+  "entrypoints": { "client": ["com.klclient.KLClient"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
